@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>TUGAS BASIS DATA</title>
+</head>
+<body>
+     <header>
+    <div class="logo">TUGAS BASIS DATA</div>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="Attribute.html">Attribute</a> |
+      <a href="Entitas.html">Entitas</a> |
+      <a href="Relasi.html">Relasi</a>
+    </nav>
+    </header><br>
+
+<main>
+    <article>
+        <h2>Entity Relationship Diagram</h2>
+        <p>Entity Relationship Diagram adalah diagram yang memodelkan struktur logis data dalam sistem dengan menunjukkan entitas (objek penting), atributnya, dan relasi antar entitas. ERD dipakai di perancangan basis data untuk memahami kebutuhan data sebelum membuat tabel.</p>
+        <p>Dalam blog ini berisikan pengertian model sistem yang menunjukkan entitas (objek penting), atributnya, dan relasi antar entitas.</p>
+        <p>1. Primary Key (Kunci Utama)
+
+🔹 Pengertian:
+Atribut unik yang digunakan untuk mengidentifikasi setiap record secara unik dalam sebuah tabel. Tidak boleh bernilai NULL dan tidak boleh ada duplikasi.</p>
+<table>
+    <tr>
+        <th>NO</th>
+        <th>Nama Entitas</th>
+        <th>Prymary key</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Mahasiswa</td>
+        <td>NIM</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Dosen</td>
+        <td>NIP</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Mata kuliah</td>
+        <td>kode MK</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Transaksi</td>
+        <td>ID Transaksi</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>barang</td>
+        <td>Kode barang</td>
+    </tr>
+</table><br>
+
+<p>2. Foreign Key (Kunci Tamu / Asing)
+
+🔹 Pengertian:
+Atribut yang digunakan untuk menghubungkan antar tabel. Nilainya berasal dari Primary Key tabel lain</p>
+<table>
+    <tr>
+        <th>NO</th>
+        <th>Nama Entitas</th>
+        <th>Foreign Key</th>
+        <th>relasi ke tabel</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Mahasiswa</td>
+        <td>Kode jurusan</td>
+        <td>Jurusan</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Dosen</td>
+        <td>Kode departemen</td>
+        <td>Departemen</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Mata kuliah</td>
+        <td>Kode dosen</td>
+        <td>Dosen</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Transaksi</td>
+        <td>Kode pelanggan</td>
+        <td>Pelanggan</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Barang</td>
+        <td>Kode supplier</td>
+        <td>Supplier</td>
+    </tr>
+</table><br>
+
+<p>3. Candidate Key (Kunci Kandidat)
+
+🔹 Pengertian:
+Atribut atau kombinasi atribut yang dapat dijadikan Primary Key karena unik dan tidak NULL. Dari beberapa Candidate Key, satu dipilih menjadi Primary Key.</p>
+<table>
+    <tr>
+        <th>NO</th>
+        <th>Nama Entitas</th>
+        <th>Candidate Key</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Mahasiswa</td>
+        <td>NIM, Email</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Dosen</td>
+        <td>NIP, Email</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Mata kuliah</td>
+        <td>Kode MK, Nama MK</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Transaksi</td>
+        <td>ID Transaksi, No. Invoice</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Barang</td>
+        <td>Kode barang, Nama barang</td>
+    </tr>
+</table>
+    </article>
+</main>   
+</body>
+</html>

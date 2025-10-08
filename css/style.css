@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --primary: #000000;    /* Ungu utama */
+  --secondary: #f3f4f6;  /* Abu muda background */
+  --text: #1f2937;       /* Warna teks utama */
+}
+
+body {
+  background-color: var(--secondary);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+main {
+  /* max-width: 900px; */
+  margin: 80px auto;
+  background-color: #fff;
+  padding: 40px 50px;
+  /* border-radius: 16px; */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+main h2 {
+  font-size: 28px;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+ main p {
+    font-size: 16px;
+    margin-bottom: 15px;
+ }
+
+header {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  main {
+    margin: 40px 20px;
+    padding: 25px;
+  }
+}
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+th, td {
+      border: 1px solid #000000;
+      padding: 10px;
+    }
+    th {
+      background-color: #ffffff;
+    }

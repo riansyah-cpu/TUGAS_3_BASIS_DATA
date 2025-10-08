@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>TUGAS BASIS DATA</title>
+</head>
+<body>
+     <header>
+    <div class="logo">TUGAS BASIS DATA</div>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="Attribute.html">Attribute</a> |
+      <a href="Entitas.html">Entitas</a> |
+      <a href="Relasi.html">Relasi</a>
+    </nav>
+    </header><br>
+    <main>
+      <article>
+        <h2>Relasi</h2>
+        <p>Relasi adalah hubungan antara dua entitas atau lebih dalam sebuah basis data. Relasi ini menggambarkan bagaimana entitas-entitas tersebut saling berinteraksi dan berhubungan satu sama lain. Dalam model basis data relasional, relasi biasanya direpresentasikan dalam bentuk tabel yang menghubungkan entitas-entitas tersebut melalui kunci primer dan kunci asing.</p>
+        <p>Jenis-jenis relasi dalam basis data meliputi:</p>
+        <p>1. One-to-One (1:1): Setiap entitas di satu tabel berhubungan dengan tepat satu entitas di tabel lain.</p>
+        <p>2. One-to-Many (1:N): Satu entitas di satu tabel dapat berhubungan dengan banyak entitas di tabel lain, tetapi setiap entitas di tabel lain hanya berhubungan dengan satu entitas di tabel pertama.</p>
+        <p>3. Many-to-Many (M:N): Banyak entitas di satu tabel dapat berhubungan dengan banyak entitas di tabel lain. Relasi ini biasanya dipecah menjadi dua relasi one-to-many dengan menggunakan tabel penghubung (junction table).</p>
+        <p>Contoh relasi dalam basis data:</p>
+        <p>- Relasi antara tabel "Mahasiswa" dan "Kelas" dimana satu mahasiswa dapat mengikuti banyak kelas (One-to-Many).</p>
+        <p>- Relasi antara tabel "Dosen" dan "Mata Kuliah" dimana satu dosen dapat mengajar banyak mata kuliah, dan satu mata kuliah dapat diajar oleh banyak dosen (Many-to-Many).</p>
+        <p>Relasi sangat penting dalam perancangan basis data karena membantu memastikan integritas data dan memudahkan pengambilan informasi yang relevan dari berbagai entitas yang saling terkait.</p>
+        <p><strong>Mengapa Many-to-Many Tidak Baik Digunakan Langsung pada ERD</strong></p>
+        <p>Relasi Many-to-Many (M:N) tidak baik digunakan langsung pada Entity Relationship Diagram (ERD) karena beberapa alasan berikut:</p>
+        <p>1. Kompleksitas: Relasi Many-to-Many dapat menambah kompleksitas pada desain basis data. Hal ini dapat membuat pemahaman tentang struktur data menjadi lebih sulit, terutama bagi mereka yang tidak berpengalaman dalam desain basis data.</p>
+        <p>2. Kesulitan dalam Implementasi: Basis data relasional tidak mendukung relasi Many-to-Many secara langsung. Untuk mengimplementasikan relasi ini, biasanya diperlukan tabel penghubung (junction table) yang memecah relasi Many-to-Many menjadi dua relasi One-to-Many. Ini menambah langkah tambahan dalam desain dan implementasi basis data.</p>
+        <p>3. Redundansi Data: Tanpa tabel penghubung, relasi Many-to-Many dapat menyebabkan redundansi data. Misalnya, jika satu entitas berhubungan dengan banyak entitas lain, informasi yang sama mungkin perlu disimpan berulang kali, yang dapat menyebabkan inkonsistensi data.</p>
+        <p>4. Kesulitan dalam Query: Query yang melibatkan relasi Many-to-Many dapat menjadi lebih rumit dan kurang efisien. Dengan menggunakan tabel penghubung, query dapat disederhanakan dan dioptimalkan untuk kinerja yang lebih baik.</p>
+        <p>5. Pemeliharaan Data: Relasi Many-to-Many dapat menyulitkan pemeliharaan data. Dengan tabel penghubung, perubahan pada satu entitas dapat dikelola dengan lebih mudah tanpa mempengaruhi entitas lain secara langsung.</p>
+        <p>Oleh karena itu, untuk menjaga kesederhanaan, efisiensi, dan integritas data, disarankan untuk selalu menggunakan tabel penghubung saat menangani relasi Many-to-Many dalam desain basis data.</p>
+      </article>
+    </main>
+  
+    
+</body>
+</html>
